@@ -1,0 +1,15 @@
+{
+    "ModTitle": "Full Medieval Alchemist",
+    "ModVersion": "0.2",
+    "ModAuthor": "SillyPrincess",
+    "ContactInfo": "Nexus",
+    "DFUnity_Version": "1.1.1",
+    "ModDescription": "[BETA RELEASE] Allows casting of spells with ingredients and coins",
+    "GUID": "a6544ceb-5b0d-4959-a342-da01347bd814",
+    "Files": [
+        "Assets/Game/Mods/Full Medieval Alchemist BETA/Scripts/FullMedievalAlchemistMain.cs",
+        "Assets/Game/Mods/Full Medieval Alchemist BETA/modsettings.json",
+        "Assets/Game/Mods/Full Medieval Alchemist BETA/Scripts/FullAlchemicalInterface.cs",
+        "Assets/Game/Mods/Full Medieval Alchemist BETA/Textures/mockup.png"
+    ]
+}

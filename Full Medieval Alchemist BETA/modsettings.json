@@ -1,0 +1,20 @@
+{
+    "Version": null,
+    "Sections": [
+        {
+            "Name": "Input_Settings",
+            "Description": "Settings for activating the FAI and other fuctions.",
+            "IsAdvanced": false,
+            "Keys": [
+                {
+                    "Value": "O",
+                    "Name": "Activation_Key",
+                    "Description": "Key to activate the FAI",
+                    "$version": "v1",
+                    "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.TextKey"
+                }
+            ],
+            "$version": "v1"
+        }
+    ]
+}
